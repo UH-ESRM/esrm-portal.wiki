@@ -1,1 +1,0 @@
-This explores the use of different **Drupal modules** for the **Electronic Lab Notebook** section of the ESRM Portal. 
