@@ -1,4 +1,4 @@
-This explores the use of different **Drupal 8 modules** for the **Electronic Lab Notebook** (ELN) section of the ESRM Portal. The idea is that data collection is done through multiple fields in a custom content type. The following lists some of the possible fields for the custom content type.  
+The following lists different **Drupal 8 modules** that are good candidate for use with an **Electronic Lab Notebook** (ELN). The approach is that data collection is done through multiple fields in a custom content type. The following lists some of the possible fields for the custom content type.  
 
 * [Tablefield](https://www.drupal.org/project/tablefield)- attach tabular data 
 * [Range](https://www.drupal.org/project/range) - a numeric (int, decimal, float) range field, e.g., min to max
