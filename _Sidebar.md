@@ -1,1 +1,1 @@
-[Home](Wikie Home)
+[Home](https://github.com/UH-ESRM/esrm-portal/wiki)
